@@ -1,16 +1,14 @@
-## Hi there 👋
+# Prep IELTS Now
 
-<!--
-**prepieltsnow/prepieltsnow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free computer-delivered IELTS practice online.
 
-Here are some ideas to get you started:
+Prep IELTS Now is a free computer-delivered IELTS practice platform. Practise Reading, Listening, Writing and Speaking in Practice Mode with hints and explanations, or Exam Mode under real timing, track your predicted band score, and follow a study plan built around your target band and exam date.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: https://prepieltsnow.com/
+- Facebook: https://www.facebook.com/prepieltsnow
+- Instagram: https://www.instagram.com/prepieltsnow
+- TikTok: https://www.tiktok.com/@prepieltsnow
+- LinkedIn: https://www.linkedin.com/company/prep-ielts-now/
+- YouTube: https://www.youtube.com/@prepIELTSnow
+
+Founded by Farhad Hossain in Dhaka, Bangladesh (2026). Contact: support@prepieltsnow.com
